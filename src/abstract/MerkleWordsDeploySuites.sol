@@ -27,7 +27,7 @@ string constant MERKLE_WORDS_SUITE = "merkle-words";
 /// published package excludes `test/`.
 abstract contract MerkleWordsDeploySuites is RainDeploySuitesBase {
     /// @inheritdoc RainDeploySuitesBase
-    function declaration() internal pure override returns (DeployDeclaration memory) {
+    function declaration() internal view override returns (DeployDeclaration memory) {
         DeployDeclaration memory declared;
         LibRainDeployDeclaration.extend(declared);
         LibRainDeployZoltuMechanism.extend(declared);
